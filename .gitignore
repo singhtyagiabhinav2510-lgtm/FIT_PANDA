@@ -1,0 +1,25 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# Environment variables and API keys
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Large Food-101 dataset
+data/food_classification/
+
+# Downloaded archives
+*.tar.gz
+
+# Detailed USDA retrieval data
+data/usda_food_details.json
+
+# Temporary database backups and intermediate files
+data/nutrition_database_backup.csv
+data/nutrition_database_usda_preview.csv
+data/usda_food_candidates*.json

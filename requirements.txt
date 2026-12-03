@@ -1,0 +1,14 @@
+streamlit
+torch
+torchvision
+pillow
+numpy
+pandas
+matplotlib
+ultralytics
+
+.\venv\Scripts\Activate.ps1
+
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+streamlit run app.py
